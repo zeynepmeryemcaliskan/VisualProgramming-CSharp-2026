@@ -66,12 +66,11 @@ Every project README contains:
 | 05 | Simple Calculator | Homework | `Week05/SimpleCalculator` | ⏳ |
 | 06 | Course Registration System | Assignment 5 | `Week06/CourseRegistrationSystem` | ⏳ |
 | 06 | Internship Application | Assignment 6 | `Week06/InternshipApplication` | ⏳ |
-| 07 | Library Book Management | Assignment 7 | `Week07/LibraryBookManagement` | ⏳ |
 | 09 | KBU Student Affairs Workstation | Lab 9 | `Week09/StudentAffairsWorkstation` | ⏳ |
-| 10 | SQLite Student Management | Lab 10 | `Week10/StudentManagementSQL` | ⏳ |
 | 11 | Student Manager (SQLite CRUD) | Lab | `Week11/StudentManager` | ⏳ |
 | 11 | Student Dashboard (SQL Server + GDI+) | Mini Project | `Week11/StudentDashboard` | ⏳ |
-| 11 | Graphics Drawing & Animation | Labs 3–4 | `Week11/GraphicsLabs` | ⏳ |
+| 11 | House Scene & Moving Car | Lab 3 | `Week11/HouseScene` | ⏳ |
+| 11 | Bouncing Ball | Lab 4 | `Week11/BouncingBall` | ⏳ |
 
 ✅ done · ⏳ in progress
 
