@@ -1,0 +1,73 @@
+## Visual Studio / .NET build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio user and cache files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+## Test results and coverage
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+## Temporary and generated files
+*.tmp
+*.cache
+*.log
+*.pdb
+*.ilk
+*.obj
+*_i.c
+*_p.c
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+## SQL Server LocalDB files created at run time
+*.mdf
+*.ldf
+
+## SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+## Secrets: never commit passwords or connection strings with credentials
+*.env
+secrets.json
+appsettings.Development.json
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Rider / VS Code
+.idea/
+.vscode/
