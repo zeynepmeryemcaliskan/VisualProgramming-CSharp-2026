@@ -76,6 +76,7 @@ Every project README contains:
 | 11 | Student Dashboard (SQL Server + GDI+) | Mini Project | `Week11/StudentDashboard` | ✅ |
 | 11 | House Scene & Moving Car | Lab 3 | `Week11/HouseScene` | ✅ |
 | 11 | Bouncing Ball | Lab 4 | `Week11/BouncingBall` | ✅ |
+| 13 | Student Hub (User Controls + LINQ) | Lab 13 | `Week13/StudentHub` | ✅ |
 
 ✅ done · ⏳ in progress
 
