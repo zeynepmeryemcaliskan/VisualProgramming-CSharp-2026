@@ -70,7 +70,7 @@ Every project README contains:
 | 11 | Student Manager (SQLite CRUD) | Lab | `Week11/StudentManager` | ✅ |
 | 11 | Student Dashboard (SQL Server + GDI+) | Mini Project | `Week11/StudentDashboard` | ✅ |
 | 11 | House Scene & Moving Car | Lab 3 | `Week11/HouseScene` | ✅ |
-| 11 | Bouncing Ball | Lab 4 | `Week11/BouncingBall` | ⏳ |
+| 11 | Bouncing Ball | Lab 4 | `Week11/BouncingBall` | ✅ |
 
 ✅ done · ⏳ in progress
 
