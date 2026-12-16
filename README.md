@@ -67,6 +67,7 @@ Every project README contains:
 | 05 | MDI Notes App (with modeless Find) | Challenge | `Week05/MdiNotes` | ✅ |
 | 06 | Course Registration System | Assignment 5 | `Week06/CourseRegistrationSystem` | ✅ |
 | 06 | Internship Application | Assignment 6 | `Week06/InternshipApplication` | ✅ |
+| 07 | Mini Roster | Practica | `Week07/MiniRoster` | ✅ |
 | 09 | KBU Student Affairs Workstation | Lab 9 | `Week09/StudentAffairsWorkstation` | ✅ |
 | 11 | Student Manager (SQLite CRUD) | Lab | `Week11/StudentManager` | ✅ |
 | 11 | Student Dashboard (SQL Server + GDI+) | Mini Project | `Week11/StudentDashboard` | ✅ |
