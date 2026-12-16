@@ -1,0 +1,156 @@
+===== ENGINEERING CALCULATOR =====
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 1
+
+Radius (m): 2
+Area          = 12.57 m^2
+Circumference = 12.57 m
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 2
+
+Width (m): 3
+Height (m): 4,5
+Area      = 13.50 m^2
+Perimeter = 15.00 m
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 3
+
+Base (m): 10
+Height (m): 4
+Area = 20.00 m^2
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 4
+
+Current I (A): 0.5
+Resistance R (ohm): 220
+Voltage V = 110.00 V
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 5
+
+Voltage V (V): 230
+Current I (A): 2
+Power P = 460.00 W
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 6
+
+Temperature (C): 100
+100.00 C = 212.00 F
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 6
+
+Temperature (C): -300
+Below absolute zero (-273.15 C) -- not a real temperature.
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 7
+
+Mass m (kg): 1000
+Velocity v (m/s): 20
+Kinetic energy E = 200000.00 J
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 8
+
+Unknown choice. Please enter a number from the menu.
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 3
+
+Base (m): abc
+  Not a number, try again.
+Base (m): -5
+  The value must be greater than 0, try again.
+Base (m): 0
+  The value must be greater than 0, try again.
+Base (m): 6
+Height (m): 9
+Area = 27.00 m^2
+
+1) Circle      -- area and circumference
+2) Rectangle   -- area and perimeter
+3) Triangle    -- area
+4) Ohm's law   -- V = I x R
+5) Power       -- P = V x I
+6) Temperature -- Celsius to Fahrenheit
+7) Kinetic energy -- E = 1/2 x m x v^2
+0) Exit
+Choice: 0
+
+Goodbye!

@@ -59,6 +59,7 @@ Every project README contains:
 
 | Week | Project | Type | Folder | Status |
 |------|---------|------|--------|--------|
+| 01 | Engineering Calculator | Assignment 1 / Lab 1 | `Week01/EngineeringCalculator` | ✅ |
 | 04 | Student Register | Lab | `Week04/StudentRegister` | ✅ |
 | 05 | HelloGUI | Lab 1 | `Week05/HelloGUI` | ✅ |
 | 05 | Age Calculator | Lab 2 | `Week05/AgeCalculator` | ✅ |
