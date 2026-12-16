@@ -1,0 +1,16 @@
+-- Step 5: DELETE one student, confirmed, absence verified
+-- Safety Trio: WHERE written first; SELECT before; prediction = 1 row
+sqlite> SELECT Id, Name, Department FROM Students WHERE Id = 20250008;
+Id        Name         Department
+--------  -----------  ------------------------
+20250008  Burak Dogan  Mechatronics Engineering
+sqlite> DELETE FROM Students WHERE Id = 20250008;
+(1 row affected)
+-- After: the same SELECT must return no rows, and the total drops from 10 to 9
+sqlite> SELECT Id, Name, Department FROM Students WHERE Id = 20250008;
+(no rows)
+sqlite> SELECT COUNT(*) AS Total FROM Students;
+Total
+-----
+9
+

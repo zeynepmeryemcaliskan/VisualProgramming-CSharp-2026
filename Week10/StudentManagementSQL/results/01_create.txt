@@ -1,0 +1,22 @@
+-- Step 1: CREATE StudentManagement.db and the Students table
+-- The database file is created the first time it is opened.
+sqlite> DROP TABLE IF EXISTS Students;
+OK
+sqlite> CREATE TABLE Students (
+   ...>     Id         INTEGER PRIMARY KEY,
+   ...>     Name       TEXT    NOT NULL,
+   ...>     Department TEXT    NOT NULL,
+   ...>     Level      INTEGER CHECK (Level BETWEEN 1 AND 4),
+   ...>     GPA        REAL    DEFAULT 0.0 CHECK (GPA BETWEEN 0 AND 4)
+   ...> );
+OK
+-- Trust, but verify: read the schema back before the first insert
+sqlite> PRAGMA table_info(Students);
+cid  name        type     notnull  dflt_value  pk
+---  ----------  -------  -------  ----------  --
+0    Id          INTEGER  0        NULL        1
+1    Name        TEXT     1        NULL        0
+2    Department  TEXT     1        NULL        0
+3    Level       INTEGER  0        NULL        0
+4    GPA         REAL     0        0.0         0
+

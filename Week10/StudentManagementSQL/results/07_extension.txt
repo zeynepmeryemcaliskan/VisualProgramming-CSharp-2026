@@ -1,0 +1,11 @@
+-- Step 7 (optional extension): the best student
+sqlite> SELECT MAX(GPA) AS BestGPA FROM Students;
+BestGPA
+-------
+3.90
+-- Who has it? Compare with a subquery so ties are not lost
+sqlite> SELECT Id, Name, Department, GPA FROM Students WHERE GPA = (SELECT MAX(GPA) FROM Students);
+Id        Name        Department            GPA
+--------  ----------  --------------------  ----
+20250006  Can Ozturk  Computer Engineering  3.90
+

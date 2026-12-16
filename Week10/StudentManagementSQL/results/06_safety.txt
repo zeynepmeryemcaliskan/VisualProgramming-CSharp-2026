@@ -1,0 +1,42 @@
+-- Step 6: Safety procedure (Before SELECT -> operation -> After SELECT, always in pairs)
+-- 6a. The schema is the second wall: GPA 4.50 breaks CHECK (expected: error, 0 rows)
+sqlite> INSERT INTO Students (Id, Name, Department, Level, GPA) VALUES (20250011, 'Test Student', 'Computer Engineering', 2, 4.50);
+Error: CHECK constraint failed: GPA BETWEEN 0 AND 4
+-- 6b. A duplicate PRIMARY KEY is refused (expected: error)
+sqlite> INSERT INTO Students (Id, Name, Department, Level, GPA) VALUES (20250001, 'Copy of Elif', 'Computer Engineering', 3, 3.00);
+Error: UNIQUE constraint failed: Students.Id
+-- 6c. A risky change inside a transaction: see it, then ROLLBACK
+sqlite> SELECT Id, Name, GPA FROM Students WHERE Department = 'Civil Engineering';
+Id        Name        GPA
+--------  ----------  ----
+20250005  Ayse Sahin  3.05
+sqlite> BEGIN TRANSACTION;
+OK
+sqlite> UPDATE Students SET GPA = 0 WHERE Department = 'Civil Engineering';
+(1 row affected)
+sqlite> SELECT Id, Name, GPA FROM Students WHERE Department = 'Civil Engineering';
+Id        Name        GPA
+--------  ----------  ----
+20250005  Ayse Sahin  0.00
+sqlite> ROLLBACK;
+OK
+sqlite> SELECT Id, Name, GPA FROM Students WHERE Department = 'Civil Engineering';
+Id        Name        GPA
+--------  ----------  ----
+20250005  Ayse Sahin  3.05
+-- 6d. Integrity check and a backup copy, then prove the backup can be read
+sqlite> PRAGMA integrity_check;
+integrity_check
+---------------
+ok
+sqlite> VACUUM INTO 'backup.db';
+OK
+sqlite> ATTACH DATABASE 'backup.db' AS bak;
+OK
+sqlite> SELECT COUNT(*) AS RowsInBackup FROM bak.Students;
+RowsInBackup
+------------
+9
+sqlite> DETACH DATABASE bak;
+OK
+

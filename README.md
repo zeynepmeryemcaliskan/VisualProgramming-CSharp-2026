@@ -69,6 +69,7 @@ Every project README contains:
 | 06 | Internship Application | Assignment 6 | `Week06/InternshipApplication` | ✅ |
 | 07 | Mini Roster | Practica | `Week07/MiniRoster` | ✅ |
 | 09 | KBU Student Affairs Workstation | Lab 9 | `Week09/StudentAffairsWorkstation` | ✅ |
+| 10 | Student Management SQL (seven SQL steps) | Lab 10 Part A | `Week10/StudentManagementSQL` | ✅ |
 | 11 | Student Manager (SQLite CRUD) | Lab | `Week11/StudentManager` | ✅ |
 | 11 | Student Dashboard (SQL Server + GDI+) | Mini Project | `Week11/StudentDashboard` | ✅ |
 | 11 | House Scene & Moving Car | Lab 3 | `Week11/HouseScene` | ✅ |

@@ -1,0 +1,53 @@
+-- Step 3: Five SELECTs (named columns only, never SELECT *)
+-- 3a. Columns: choose what to see
+sqlite> SELECT Id, Name, GPA FROM Students;
+Id        Name          GPA
+--------  ------------  ----
+20250001  Elif Demir    3.40
+20250002  Ahmet Yilmaz  2.85
+20250003  Zeynep Kaya   3.72
+20250004  Mehmet Celik  2.10
+20250005  Ayse Sahin    3.05
+20250006  Can Ozturk    3.90
+20250007  Selin Arslan  2.60
+20250008  Burak Dogan   1.95
+20250009  Aylin Koc     3.15
+20250010  Emre Aydin    2.45
+-- 3b. WHERE: only Computer Engineering students
+sqlite> SELECT Id, Name, Level FROM Students WHERE Department = 'Computer Engineering';
+Id        Name          Level
+--------  ------------  -----
+20250001  Elif Demir    3
+20250002  Ahmet Yilmaz  2
+20250006  Can Ozturk    4
+-- 3c. LIKE: names that start with A
+sqlite> SELECT Id, Name, Department FROM Students WHERE Name LIKE 'A%';
+Id        Name          Department
+--------  ------------  --------------------------------------
+20250002  Ahmet Yilmaz  Computer Engineering
+20250005  Ayse Sahin    Civil Engineering
+20250009  Aylin Koc     Electrical and Electronics Engineering
+-- 3d. ORDER BY: highest GPA first
+sqlite> SELECT Name, GPA FROM Students ORDER BY GPA DESC;
+Name          GPA
+------------  ----
+Can Ozturk    3.90
+Zeynep Kaya   3.72
+Elif Demir    3.40
+Aylin Koc     3.15
+Ayse Sahin    3.05
+Ahmet Yilmaz  2.85
+Selin Arslan  2.60
+Emre Aydin    2.45
+Mehmet Celik  2.10
+Burak Dogan   1.95
+-- 3e. Named (aliased) columns: honour students, alphabetical
+sqlite> SELECT Name AS Student, Department AS Dept, GPA AS Average FROM Students WHERE GPA >= 3.0 ORDER BY Name;
+Student      Dept                                    Average
+-----------  --------------------------------------  -------
+Aylin Koc    Electrical and Electronics Engineering  3.15
+Ayse Sahin   Civil Engineering                       3.05
+Can Ozturk   Computer Engineering                    3.90
+Elif Demir   Computer Engineering                    3.40
+Zeynep Kaya  Electrical and Electronics Engineering  3.72
+

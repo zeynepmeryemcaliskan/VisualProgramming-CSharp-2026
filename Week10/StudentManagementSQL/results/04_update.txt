@@ -1,0 +1,14 @@
+-- Step 4: UPDATE one student by key, verified on both sides
+-- Safety Trio: WHERE written first; SELECT before; prediction = 1 row (Id is the PRIMARY KEY)
+sqlite> SELECT Id, Name, GPA FROM Students WHERE Id = 20250004;
+Id        Name          GPA
+--------  ------------  ----
+20250004  Mehmet Celik  2.10
+sqlite> UPDATE Students SET GPA = 2.55 WHERE Id = 20250004;
+(1 row affected)
+-- After: the same SELECT must show the new GPA
+sqlite> SELECT Id, Name, GPA FROM Students WHERE Id = 20250004;
+Id        Name          GPA
+--------  ------------  ----
+20250004  Mehmet Celik  2.55
+
