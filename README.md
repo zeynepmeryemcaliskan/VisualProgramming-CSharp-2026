@@ -61,7 +61,7 @@ Every project README contains:
 |------|---------|------|--------|--------|
 | 04 | Student Register | Lab | `Week04/StudentRegister` | ✅ |
 | 05 | HelloGUI | Lab 1 | `Week05/HelloGUI` | ✅ |
-| 05 | Age Calculator | Lab 2 | `Week05/AgeCalculator` | ⏳ |
+| 05 | Age Calculator | Lab 2 | `Week05/AgeCalculator` | ✅ |
 | 05 | Student Grade Calculator | Lab 4 | `Week05/StudentGradeCalculator` | ⏳ |
 | 05 | Simple Calculator | Homework | `Week05/SimpleCalculator` | ⏳ |
 | 06 | Course Registration System | Assignment 5 | `Week06/CourseRegistrationSystem` | ⏳ |
