@@ -69,6 +69,7 @@ Every project README contains:
 | 06 | Course Registration System | Assignment 5 | `Week06/CourseRegistrationSystem` | ✅ |
 | 06 | Internship Application | Assignment 6 | `Week06/InternshipApplication` | ✅ |
 | 07 | Mini Roster | Practica | `Week07/MiniRoster` | ✅ |
+| 07 | Library Book Management | Lab 7 + Assignment 7 | `Week07/LibraryBookManagement` | ✅ |
 | 09 | KBU Student Affairs Workstation | Lab 9 | `Week09/StudentAffairsWorkstation` | ✅ |
 | 10 | Student Management SQL (seven SQL steps) | Lab 10 Part A | `Week10/StudentManagementSQL` | ✅ |
 | 11 | Student Manager (SQLite CRUD) | Lab | `Week11/StudentManager` | ✅ |
